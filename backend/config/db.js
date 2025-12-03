@@ -15,6 +15,6 @@ const pool = mysql.createPool({
 // สร้าง connection จาก pool
 const db = pool.promise();
 
-console.log('อยากลาออกเด้แม๊');
+console.log('ฝากบอกปีศาจด้วยว่าจิตวิญญาณกูไม่ขาย._.');
 
 module.exports = db;
